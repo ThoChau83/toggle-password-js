@@ -1,4 +1,4 @@
-##Toggle password
+# Toggle Password
 This is one of my first mini-projects. It's a simple, functional feature that allows users to show or hide their password
 
 ## About the Project
